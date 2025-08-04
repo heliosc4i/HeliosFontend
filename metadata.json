@@ -1,0 +1,5 @@
+{
+  "name": "GesPlan",
+  "description": "An application for managing staff schedules and planning using Gemini AI for automated generation.",
+  "requestFramePermissions": []
+}
